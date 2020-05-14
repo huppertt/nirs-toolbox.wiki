@@ -1,5 +1,5 @@
 The NIRS toolbox (Brain AnalyzIR) toolbox 
 
-Installation
+`Installation`
 Setup
 Examples
